@@ -296,6 +296,11 @@ Create a `.env` file (see `.env.example`):
 | `ADMIN_SECRET_KEY`             | Yes      | —                                     | Stellar secret key (`S...`) used to sign transactions                 |
 | `PROJECT_REGISTRY_CONTRACT_ID` | Yes      | —                                     | Soroban contract address for the ProjectRegistry                      |
 | `RPC_URL`                      | No       | `https://soroban-testnet.stellar.org` | Stellar RPC endpoint                                                  |
+| `STELLAR_RPC_URL`              | No       | `https://soroban-testnet.stellar.org` | RPC URL shown for the Stellar chain registry entry; submissions use `RPC_URL` (see [docs/MULTICHAIN.md](./docs/MULTICHAIN.md)) |
+| `ETH_RPC_URL`                  | No       | —                                     | Enables the Ethereum registry entry at startup; broadcasts to it return `501` |
+| `ETH_CONTRACT_ADDRESS`         | No       | —                                     | Contract address stored on the Ethereum registry entry               |
+| `POLYGON_RPC_URL`              | No       | —                                     | Enables the Polygon registry entry at startup; broadcasts to it return `501` |
+| `POLYGON_CONTRACT_ADDRESS`     | No       | —                                     | Contract address stored on the Polygon registry entry                |
 | `PORT`                         | No       | `3001`                                | HTTP port the server listens on                                       |
 | `FRONTEND_URL`                 | No       | `http://localhost:3000`               | Origin allowed by CORS                                                |
 | `IMPACT_CERTIFICATE_PRIVATE_KEY` | Yes, except in development and test | — | Canonical base64-encoded 32-byte Ed25519 seed. Generate with `openssl rand -base64 32`. Development and test use an ephemeral key when unset. |

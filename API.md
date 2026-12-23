@@ -1280,6 +1280,9 @@ Triggers an on-demand digest dispatch to subscribers.
 
 ## 16. Multi-Chain Integrations
 
+Configuration, broadcast target selection, and failure behaviour are covered
+in [docs/MULTICHAIN.md](./docs/MULTICHAIN.md).
+
 ### `GET /v1/chains` & `GET /v1/chains/:id`
 
 Lists configured blockchains (Stellar, Polygon, Ethereum, etc.) and active RPC
